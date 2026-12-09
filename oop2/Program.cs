@@ -15,6 +15,18 @@
                extended. Large objects are passed by reference, so they are not copied again and
                again, and one object can be shared and updated from many places. */
             #endregion
+
+
+            #region Q2
+            /* a) Which class is the parent class?   Answer: Shipment
+               b) Which class is the child class?    Answer: ExpressShipment
+               c) What members are inherited by ExpressShipment?
+                  Answer: The TrackingCode property (all accessible members of Shipment).
+                  Constructors are not inherited.
+               d) Why is inheritance better than duplicating the same code in multiple classes?
+                  Answer: It removes duplication, so a fix or change is made in one place only,
+                  the code is shorter and easier to maintain, and it models the "is-a" relation. */
+            #endregion
         }
     }
 }
