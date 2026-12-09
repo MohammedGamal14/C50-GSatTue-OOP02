@@ -88,6 +88,13 @@
             Console.WriteLine();
             #endregion
 
+            #region 7. Print the remaining shipments
+            Console.WriteLine("========================================");
+            Console.WriteLine("Remaining Shipments");
+            Console.WriteLine("========================================");
+            deliveryCenter.PrintAllShipments();
+            #endregion
+
 
 
         }
