@@ -75,6 +75,19 @@
             Console.WriteLine();
             #endregion
 
+            #region 6. Remove one shipment
+            string removeCode = InputHelper.ReadNonEmptyString("Enter Tracking Code to Remove: ");
+            if (deliveryCenter.RemoveShipment(removeCode))
+            {
+                Console.WriteLine("Shipment Removed Successfully.");
+            }
+            else
+            {
+                Console.WriteLine("Shipment not found.");
+            }
+            Console.WriteLine();
+            #endregion
+
 
 
         }
