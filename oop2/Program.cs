@@ -61,6 +61,20 @@
             deliveryCenter.PrintAllShipments();
             #endregion
 
+            #region 5. Search using the tracking code indexer
+            string searchCode = InputHelper.ReadNonEmptyString("Enter Tracking Code to Search: ");
+            Shipment? foundShipment = deliveryCenter[searchCode];
+            if (foundShipment != null)
+            {
+                Console.WriteLine("Shipment found: " + foundShipment.TrackingCode + " - " + foundShipment.Description);
+            }
+            else
+            {
+                Console.WriteLine("Shipment not found.");
+            }
+            Console.WriteLine();
+            #endregion
+
 
 
         }
