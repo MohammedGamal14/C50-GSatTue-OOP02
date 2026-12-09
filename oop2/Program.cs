@@ -27,6 +27,14 @@
                   Answer: It removes duplication, so a fix or change is made in one place only,
                   the code is shorter and easier to maintain, and it models the "is-a" relation. */
             #endregion
+
+
+            #region 1. Create DeliveryCenter and read its name
+            DeliveryCenter deliveryCenter = new DeliveryCenter();
+            deliveryCenter.CenterName = InputHelper.ReadNonEmptyString("Enter Delivery Center Name: ");
+            Console.WriteLine();
+            #endregion
+
         }
     }
 }
