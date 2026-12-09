@@ -35,6 +35,18 @@
             Console.WriteLine();
             #endregion
 
+
+            #region 2. Read and create the three shipments
+            Console.WriteLine("--- Standard Shipment Data ---");
+            StandardShipment standardShipment = ReadStandardShipment();
+
+            Console.WriteLine("--- Express Shipment Data ---");
+            ExpressShipment expressShipment = ReadExpressShipment();
+
+            Console.WriteLine("--- International Shipment Data ---");
+            InternationalShipment internationalShipment = ReadInternationalShipment();
+            #endregion
+
         }
     }
 }
