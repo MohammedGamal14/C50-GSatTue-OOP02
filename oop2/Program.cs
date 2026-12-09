@@ -47,6 +47,15 @@
             InternationalShipment internationalShipment = ReadInternationalShipment();
             #endregion
 
+            #region 3. Add the shipments to the delivery center
+            AddToCenter(deliveryCenter, standardShipment);
+            AddToCenter(deliveryCenter, expressShipment);
+            AddToCenter(deliveryCenter, internationalShipment);
+            Console.WriteLine();
+            #endregion
+
+
+
         }
     }
 }
