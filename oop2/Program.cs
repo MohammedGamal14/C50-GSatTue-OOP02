@@ -54,6 +54,13 @@
             Console.WriteLine();
             #endregion
 
+            #region 4. Print all shipments
+            Console.WriteLine("========================================");
+            Console.WriteLine("Delivery Center : " + deliveryCenter.CenterName);
+            Console.WriteLine("========================================");
+            deliveryCenter.PrintAllShipments();
+            #endregion
+
 
 
         }
